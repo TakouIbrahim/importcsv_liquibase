@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: importcsv_liquibase
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/school_db
+    username: postgres
+    password: admin
+    driver-class-name: org.postgresql.Driver
+
+  liquibase:
+    enabled: false
+    default-schema: manage
+

@@ -1,0 +1,4 @@
+databaseChangeLog:
+  - include:
+      file: classpath:db/changelog/1.0.0/initial_schema.sql
+      relativeToChangelogFile: false
